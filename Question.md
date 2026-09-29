@@ -6,4 +6,5 @@ The CAN bus only supports communication speeds up to 1 Mbit/s.
 
 If you press the marked button, the configuration will be copied to the Windows clipboard. This allows you to easily insert it into your LabVIEW application by placing it into a string constant. 
 
-<img width="1875" height="908" alt="image" src="https://github.com/user-attachments/assets/90340678-2da5-4fcc-9e65-4fc707afaca6" />
+<img width="901" height="872" alt="image" src="https://github.com/user-attachments/assets/324a9b2e-ee3a-4bbd-8e7d-23d3b873a7d0" />
+
